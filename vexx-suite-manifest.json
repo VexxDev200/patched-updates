@@ -1,25 +1,25 @@
 {
   "schema": 2,
   "channel": "stable",
-  "released": "2026-11-14T18:40:04.334Z",
-  "version": "20261114.991e",
+  "released": "2026-11-28T13:56:39.662Z",
+  "version": "20261128.c071",
   "products": {
     "suite": {
-      "version": "20261114.991e",
-      "zip": "https://gofile.io/d/wyc59Tj8",
-      "sha256": "7b6544efdb356bf83fe1890f3c636d7f6c00802eb95e6c3c83fb01cde3e288f4",
+      "version": "20261128.c071",
+      "zip": "https://dropmefiles.com/BUiQK",
+      "sha256": "a69b82ce0eefcc1b62416f2ce33ed2ec9774f5b52bd9b7313c48e3a91ec45f37",
       "exe": {
-        "url": "https://gofile.io/d/wyc59Tj8",
-        "sha256": "7b6544efdb356bf83fe1890f3c636d7f6c00802eb95e6c3c83fb01cde3e288f4"
+        "url": "https://dropmefiles.com/BUiQK",
+        "sha256": "a69b82ce0eefcc1b62416f2ce33ed2ec9774f5b52bd9b7313c48e3a91ec45f37"
       }
     },
     "patched": {
-      "version": "20261114.991e",
+      "version": "20261128.c071",
       "zip": "",
-      "sha256": "badd848cd598a561bb63006511ff590f8bee6fa24b57637515bebde96c5ddf57"
+      "sha256": "eae6ff3ea9b0265ed271296d6b1053cfc4b78df92995095624f7db34d22e2a86"
     },
     "learn": {
-      "version": "20261114.991e",
+      "version": "20261128.c071",
       "zip": "",
       "sha256": "9124aa4ce7a649dfbec8a6868943570347dad97dc156d61de28e561c94da4ab6"
     }
