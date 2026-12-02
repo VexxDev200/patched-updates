@@ -1,25 +1,25 @@
 {
   "schema": 2,
   "channel": "stable",
-  "released": "2026-11-28T13:56:39.662Z",
-  "version": "20261128.c071",
+  "released": "2026-12-02T15:23:07.582Z",
+  "version": "20261202.bdf9",
   "products": {
     "suite": {
-      "version": "20261128.c071",
-      "zip": "https://dropmefiles.com/BUiQK",
-      "sha256": "a69b82ce0eefcc1b62416f2ce33ed2ec9774f5b52bd9b7313c48e3a91ec45f37",
+      "version": "20261202.bdf9",
+      "zip": "https://dropmefiles.com/6qUUx",
+      "sha256": "aec685c569e0c79f4a4b1123462d6bb4bdcf49308e7c8f254fbfb63b564df893",
       "exe": {
-        "url": "https://dropmefiles.com/BUiQK",
-        "sha256": "a69b82ce0eefcc1b62416f2ce33ed2ec9774f5b52bd9b7313c48e3a91ec45f37"
+        "url": "https://dropmefiles.com/6qUUx",
+        "sha256": "aec685c569e0c79f4a4b1123462d6bb4bdcf49308e7c8f254fbfb63b564df893"
       }
     },
     "patched": {
-      "version": "20261128.c071",
+      "version": "20261202.bdf9",
       "zip": "",
-      "sha256": "eae6ff3ea9b0265ed271296d6b1053cfc4b78df92995095624f7db34d22e2a86"
+      "sha256": "e3caeee2443acb51008c9781d456d71443ab310eeff5e6210ba513bed06c2f77"
     },
     "learn": {
-      "version": "20261128.c071",
+      "version": "20261202.bdf9",
       "zip": "",
       "sha256": "9124aa4ce7a649dfbec8a6868943570347dad97dc156d61de28e561c94da4ab6"
     }
