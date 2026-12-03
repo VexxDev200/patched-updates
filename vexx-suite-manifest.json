@@ -1,25 +1,25 @@
 {
   "schema": 2,
   "channel": "stable",
-  "released": "2026-12-03T23:16:28.054Z",
-  "version": "20261203.fb20",
+  "released": "2026-12-03T23:39:34.668Z",
+  "version": "20261203.13f6",
   "products": {
     "suite": {
-      "version": "20261203.fb20",
-      "zip": "https://dropmefiles.com/YBGto",
-      "sha256": "8b794d1094fbb968dc514354ded58857967351e81eb7980803a38c8198c59b24",
+      "version": "20261203.13f6",
+      "zip": "https://mega.nz/file/TmZBTbAT#XHRPzaZrI4S-eODVOsEaJd-kJ_3Ll4vPT-I3vWXg_Zg",
+      "sha256": "5d42dc8b0b9272f579a8473189e662104d082562a28cba075e4d66874562d9a9",
       "exe": {
-        "url": "https://dropmefiles.com/YBGto",
-        "sha256": "8b794d1094fbb968dc514354ded58857967351e81eb7980803a38c8198c59b24"
+        "url": "https://mega.nz/file/TmZBTbAT#XHRPzaZrI4S-eODVOsEaJd-kJ_3Ll4vPT-I3vWXg_Zg",
+        "sha256": "5d42dc8b0b9272f579a8473189e662104d082562a28cba075e4d66874562d9a9"
       }
     },
     "patched": {
-      "version": "20261203.fb20",
+      "version": "20261203.13f6",
       "zip": "",
-      "sha256": "f9e3635e0d9fa38cf68f2740b56686e07a7537197e7d22417bc6976c9016791c"
+      "sha256": "effa10c8242b094af9802fa5349bd8d0a496f2cc7f903af553452dc7b252f8f9"
     },
     "learn": {
-      "version": "20261203.fb20",
+      "version": "20261203.13f6",
       "zip": "",
       "sha256": "8f755ea90b9a89cf905abef6d2af9e2c4dde33e8667267575322992a604ceb19"
     }
