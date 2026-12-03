@@ -1,27 +1,27 @@
 {
   "schema": 2,
   "channel": "stable",
-  "released": "2026-12-02T15:23:07.582Z",
-  "version": "20261202.bdf9",
+  "released": "2026-12-03T23:16:28.054Z",
+  "version": "20261203.fb20",
   "products": {
     "suite": {
-      "version": "20261202.bdf9",
-      "zip": "https://dropmefiles.com/6qUUx",
-      "sha256": "aec685c569e0c79f4a4b1123462d6bb4bdcf49308e7c8f254fbfb63b564df893",
+      "version": "20261203.fb20",
+      "zip": "https://dropmefiles.com/YBGto",
+      "sha256": "8b794d1094fbb968dc514354ded58857967351e81eb7980803a38c8198c59b24",
       "exe": {
-        "url": "https://dropmefiles.com/6qUUx",
-        "sha256": "aec685c569e0c79f4a4b1123462d6bb4bdcf49308e7c8f254fbfb63b564df893"
+        "url": "https://dropmefiles.com/YBGto",
+        "sha256": "8b794d1094fbb968dc514354ded58857967351e81eb7980803a38c8198c59b24"
       }
     },
     "patched": {
-      "version": "20261202.bdf9",
+      "version": "20261203.fb20",
       "zip": "",
-      "sha256": "e3caeee2443acb51008c9781d456d71443ab310eeff5e6210ba513bed06c2f77"
+      "sha256": "f9e3635e0d9fa38cf68f2740b56686e07a7537197e7d22417bc6976c9016791c"
     },
     "learn": {
-      "version": "20261202.bdf9",
+      "version": "20261203.fb20",
       "zip": "",
-      "sha256": "9124aa4ce7a649dfbec8a6868943570347dad97dc156d61de28e561c94da4ab6"
+      "sha256": "8f755ea90b9a89cf905abef6d2af9e2c4dde33e8667267575322992a604ceb19"
     }
   },
   "note": "One VexxSuite.exe replaces Cloner, ASCII, PATCHED Premium, Learn together."
